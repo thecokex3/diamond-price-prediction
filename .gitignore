@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Editores
+.vscode/
+.idea/
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos temporales
+*.tmp
+~$*.xlsx
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
