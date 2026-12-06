@@ -1,0 +1,18 @@
+{
+  "filas": 5391,
+  "columnas": 11,
+  "precio_media_usd": 3930.26,
+  "precio_mediana_usd": 2401.0,
+  "precio_minimo_usd": 326,
+  "precio_maximo_usd": 18791,
+  "quilates_mediana": 0.7,
+  "correlacion_quilates_precio": 0.9215,
+  "precio_mediano_por_corte_usd": {
+    "Fair": 3342.0,
+    "Good": 2805.0,
+    "Very Good": 2545.0,
+    "Premium": 3299.0,
+    "Ideal": 1819.0
+  },
+  "nota": "Las diferencias por categoría de corte no aíslan el efecto del corte: confunden los quilates y otras propiedades."
+}

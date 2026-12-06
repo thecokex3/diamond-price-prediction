@@ -1,0 +1,41 @@
+{
+  "modelo": "RandomForestRegressor",
+  "variable_objetivo": "precio_usd",
+  "division": "80% entrenamiento / 20% prueba, aleatoria fija (random_state=42)",
+  "n_total": 5391,
+  "n_entrenamiento": 4312,
+  "n_prueba": 1079,
+  "caracteristicas_predictoras": [
+    "quilates",
+    "profundidad_pct",
+    "tabla_pct",
+    "largo_mm",
+    "ancho_mm",
+    "alto_mm",
+    "corte",
+    "color",
+    "pureza"
+  ],
+  "variables_excluidas": [
+    "indice_fuente"
+  ],
+  "configuracion": {
+    "n_estimators": 220,
+    "min_samples_leaf": 2,
+    "max_features": 0.85,
+    "random_state": 42
+  },
+  "modelo_metricas": {
+    "MAE_USD": 357.92,
+    "RMSE_USD": 715.44,
+    "R2": 0.9668,
+    "MAPE_pct": 9.59
+  },
+  "baseline_mediana_metricas": {
+    "MAE_USD": 2790.12,
+    "RMSE_USD": 4244.25,
+    "R2": -0.1667,
+    "MAPE_pct": 104.49
+  },
+  "advertencia": "Resultados de muestra histórica; no constituyen tasación comercial ni garantizan comportamiento en datos futuros."
+}
